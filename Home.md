@@ -1,4 +1,5 @@
-Module 0: Introduction (code: HP=3e69!) URL
+Module 0: Introduction (code: HP=3e69!)
+https://moodle.fernuni.ch/mod/url/view.php?id=295621
 
 Module 1 : Comparaison sociale (Code : HP=3e69!) URL
 
